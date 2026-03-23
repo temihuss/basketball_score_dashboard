@@ -14,29 +14,29 @@
             <div class="team-section">
                 <h1>HOME</h1>
                 <div class="scorebox">
-                    <h2 id="home_score">12</h2>
+                    <h2 id="home-el">0</h2>
                 </div>
                 <div class="btn-group">
-                    <button onclick="add1Home()">+1</button>
-                    <button onclick="add2Home()">+2</button>
-                    <button onclick="add3Home()">+3</button>
+                    <button onclick="addScore('home', 1)">+1</button>
+                    <button onclick="addScore('home', 2)">+2</button>
+                    <button onclick="addScore('home', 3)">+3</button>
                 </div>
             </div>
 
             <div class="team-section">
                 <h1>GUEST</h1>
                 <div class="scorebox">
-                    <h2 id="guest_score">0</h2>
+                    <h2 id="guest-el">0</h2>
                 </div>
                 <div class="btn-group">
-                    <button onclick="add1Guest()">+1</button>
-                    <button onclick="add2Guest()">+2</button>
-                    <button onclick="add3Guest()">+3</button>
+                    <button onclick="addScore('guest', 1)">+1</button>
+                    <button onclick="addScore('guest', 2)">+2</button>
+                    <button onclick="addScore('guest', 3)">+3</button>
                 </div>
             </div>
         </div>
         <div class="reset_btn">
-            <button>Reset Scores</button>
+            <button onclick="resetGame()">Reset Scores</button>
         </div>
 
     </main>

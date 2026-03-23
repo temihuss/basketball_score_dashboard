@@ -50,6 +50,9 @@ h1 {
     background-color: black;
     border-radius: 5px;
     margin-bottom: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .scorebox h2 {
@@ -67,10 +70,26 @@ h1 {
 
 button {
     padding: .7rem;
-    background-color: rgb(17, 17, 77);
+    background-color: transparent;
     color: white;
     border: 1px rgba(255, 255, 255, 0.628) solid;
     border-radius: 3px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: rgb(17, 17, 77);
+    box-shadow: 0 0 15px rgba(154, 171, 216, 0.4);
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.btn-group button {
+    font-family: 'DigitalNumbers';
 }
 
 .reset_btn {
@@ -81,4 +100,5 @@ button {
     padding: 1rem;
     font-size: 2rem;
     font-family: serif;
+    background-color: red;
 }
