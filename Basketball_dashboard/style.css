@@ -1,0 +1,84 @@
+@font-face {
+    font-family: 'DigitalNumbers';
+    src: url('fonts-DSEG_v046/DSEG7-Classic-MINI/DSEG7ClassicMini-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-width: 500px;
+    min-height: 250px;
+    background-color: rgb(17, 17, 77);
+    border-radius: 7px;
+}
+
+.dashboard-container {
+    display: flex;
+    gap: 5rem;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    color: white;
+    margin-bottom: .5rem;
+    margin-top: .7rem;
+    font-size: 2.73rem;
+
+}
+
+.scorebox {
+    width: 150px;
+    height: 100px;
+    background-color: black;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+.scorebox h2 {
+    font-family: 'DigitalNumbers', serif;
+    color: red;
+    font-size: 4rem;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+button {
+    padding: .7rem;
+    background-color: rgb(17, 17, 77);
+    color: white;
+    border: 1px rgba(255, 255, 255, 0.628) solid;
+    border-radius: 3px;
+}
+
+.reset_btn {
+    margin: 2rem;
+}
+
+.reset_btn button {
+    padding: 1rem;
+    font-size: 2rem;
+    font-family: serif;
+}
